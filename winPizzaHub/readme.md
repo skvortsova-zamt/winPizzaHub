@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-﻿# опять заново
-=======
-﻿# winPizza
 
 ## Довольно крутой проект
 
@@ -16,4 +12,4 @@
 
 ![Моё фото](chiken.jpeg)
 [Мой профиль в гитхабе](https://github.com/skvortsova-zamt)
->>>>>>> 58949e5 (Создан readme.md с разметкой Markdown, closes #1)
+
